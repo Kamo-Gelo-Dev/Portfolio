@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kamogelo Makgoba — Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursor-dot"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">KM<span class="accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#freelance" class="nav-link">Freelance</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="docs/cv.pdf" download="Kamogelo_Makgoba_CV.pdf" class="btn-nav">Download CV</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#freelance" class="mobile-link">Freelance</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="grid-overlay"></div>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-name">
+        <span class="line-reveal">Kamogelo</span>
+        <span class="line-reveal delay-1">Makgoba<span class="accent">.</span></span>
+      </h1>
+      <p class="hero-title line-reveal delay-2">Full Stack Engineer</p>
+      <p class="hero-sub line-reveal delay-3">
+        2+ years crafting end-to-end digital experiences — from pixel-perfect frontends to robust backends and everything in between.
+      </p>
+      <div class="hero-cta line-reveal delay-4">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+    <div class="hero-code-block">
+      <div class="code-window">
+        <div class="code-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="code-filename">engineer.js</span>
+        </div>
+        <pre class="code-body"><code id="typed-code"></code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span>01 / About</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title">Building the web,<br><em>one stack at a time.</em></h2>
+          <p>I'm a passionate Full Stack Software Engineer based in South Africa with 2+ years of hands-on experience building web applications that are fast, scalable, and built to last.</p>
+          <p>From crafting responsive UIs with Angular and React ecosystems, to engineering robust backend systems with Django, Spring Boot, and Laravel — I bring end-to-end ownership to every project I touch.</p>
+          <p>I'm driven by clean code, purposeful design, and the belief that great software genuinely changes lives. Currently open to full-time roles, freelance projects, and collaborative opportunities.</p>
+          <div class="about-docs">
+            <a href="docs/cv.pdf" download="Kamogelo_Makgoba_Resume_2026.pdf" class="doc-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              Download CV
+            </a>
+            <a href="docs/transcript.pdf" download="17_12_2025_20_51_34.pdf" class="doc-btn secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+              View Transcript
+            </a>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-num" data-target="2">0</span>
+            <span class="stat-suffix">+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="5">0</span>
+            <span class="stat-suffix">+</span>
+            <span class="stat-label">Projects Shipped</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="15">0</span>
+            <span class="stat-suffix">+</span>
+            <span class="stat-label">Technologies</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-num" data-target="3">0</span>
+            <span class="stat-suffix"></span>
+            <span class="stat-label">Live Client Sites</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span>02 / Skills</span>
+      </div>
+      <h2 class="section-title">My Tech Stack</h2>
+      <div class="skills-tabs">
+        <button class="tab-btn active" data-tab="frontend">Frontend</button>
+        <button class="tab-btn" data-tab="backend">Backend</button>
+        <button class="tab-btn" data-tab="databases">Databases</button>
+        <button class="tab-btn" data-tab="tools">Tools & Frameworks</button>
+      </div>
+      <div class="skills-content">
+        <div class="tab-panel active" id="tab-frontend">
+          <div class="skill-grid">
+            <div class="skill-item">
+              <div class="skill-icon">⚡</div>
+              <div class="skill-info">
+                <span class="skill-name">HTML</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:95%"></div></div>
+                <span class="skill-years">2+ years</span>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">🎨</div>
+              <div class="skill-info">
+                <span class="skill-name">CSS</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:92%"></div></div>
+                <span class="skill-years">2+ years</span>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">🔺</div>
+              <div class="skill-info">
+                <span class="skill-name">Angular</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:72%"></div></div>
+                <span class="skill-years">1 year</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-panel" id="tab-backend">
+          <div class="skill-grid">
+            <div class="skill-item">
+              <div class="skill-icon">🐍</div>
+              <div class="skill-info">
+                <span class="skill-name">Python</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:92%"></div></div>
+                <span class="skill-years">2+ years</span>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">🐘</div>
+              <div class="skill-info">
+                <span class="skill-name">PHP</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+                <span class="skill-years">2+ years</span>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">☕</div>
+              <div class="skill-info">
+                <span class="skill-name">Java (17)</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+                <span class="skill-years">2+ years</span>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">🟩</div>
+              <div class="skill-info">
+                <span class="skill-name">Node.js</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:72%"></div></div>
+                <span class="skill-years">1 year</span>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">⚙️</div>
+              <div class="skill-info">
+                <span class="skill-name">C Programming</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+                <span class="skill-years">1+ year</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-panel" id="tab-databases">
+          <div class="skill-grid">
+            <div class="skill-item">
+              <div class="skill-icon">🐬</div>
+              <div class="skill-info">
+                <span class="skill-name">MySQL</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+                <span class="skill-years">1+ year</span>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">🗃️</div>
+              <div class="skill-info">
+                <span class="skill-name">SQLite</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+                <span class="skill-years">1+ year</span>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">🍃</div>
+              <div class="skill-info">
+                <span class="skill-name">MongoDB</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:76%"></div></div>
+                <span class="skill-years">1+ year</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="tab-panel" id="tab-tools">
+          <div class="skill-grid">
+            <div class="skill-item">
+              <div class="skill-icon">🟩</div>
+              <div class="skill-info">
+                <span class="skill-name">Django</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:92%"></div></div>
+                <span class="skill-years">2+ years</span>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">🍃</div>
+              <div class="skill-info">
+                <span class="skill-name">Spring Boot</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+                <span class="skill-years">2+ years</span>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">🔴</div>
+              <div class="skill-info">
+                <span class="skill-name">Laravel</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:72%"></div></div>
+                <span class="skill-years">1 year</span>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-icon">🐳</div>
+              <div class="skill-info">
+                <span class="skill-name">Docker</span>
+                <div class="skill-bar"><div class="skill-fill" style="--w:68%"></div></div>
+                <span class="skill-years">1 year</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span>03 / Personal Projects</span>
+      </div>
+      <h2 class="section-title">Things I've Built</h2>
+      <div class="projects-grid">
+
+        <div class="project-card" data-status="live">
+          <div class="project-header">
+            <div class="project-status live">
+              <span class="pulse"></span> Completed
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Kamo-Gelo-Dev/ngo-website" target="_blank" rel="noopener" class="project-link" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">NGO Website</h3>
+          <p class="project-desc">Designed and deployed a fully responsive platform for a non-profit organisation. Focused on accessibility, donation calls, and community engagement through optimised web performance and cross-device compatibility.</p>
+          <div class="project-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+        </div>
+
+        <div class="project-card featured" data-status="live">
+          <div class="project-header">
+            <div class="project-status live">
+              <span class="pulse"></span> Completed
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Kamo-Gelo-Dev/Django-online-marketplace" target="_blank" rel="noopener" class="project-link" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="featured-badge">Featured</div>
+          <h3 class="project-title">Online Marketplace</h3>
+          <p class="project-desc">A robust e-commerce application featuring secure user authentication, product catalogues, and a dynamic shopping cart. Built with Django and Tailwind CSS, the platform utilises MongoDB for flexible data storage ensuring a seamless, high-performance shopping experience with a modern, mobile-first design.</p>
+          <div class="project-tags">
+            <span>Django</span><span>MongoDB</span><span>Tailwind CSS</span><span>Python</span>
+          </div>
+        </div>
+
+        <div class="project-card" data-status="live">
+          <div class="project-header">
+            <div class="project-status live">
+              <span class="pulse"></span> Completed
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/Kamo-Gelo-Dev/free-code-gram" target="_blank" rel="noopener" class="project-link" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Social Platform <span style="opacity:0.5;font-size:0.8em">(Instagram Clone)</span></h3>
+          <p class="project-desc">A comprehensive social networking application using PHP Laravel, replicating core Instagram functionalities — user profiles, photo uploads, and real-time social interactions. Emphasises server-side logic, relational database management, and secure scalable MVC architecture.</p>
+          <div class="project-tags">
+            <span>Laravel</span><span>PHP</span><span>MySQL</span><span>MVC</span>
+          </div>
+        </div>
+
+        <div class="project-card wip" data-status="wip">
+          <div class="project-header">
+            <div class="project-status wip">
+              <span class="pulse wip-pulse"></span> In Progress
+            </div>
+          </div>
+          <h3 class="project-title">File Manager Application</h3>
+          <p class="project-desc">Currently building a cloud-based storage solution like Google Drive, leveraging Laravel, Inertia.js, and Vue.js. Focuses on complex file system operations including folder nesting, file uploads, and secure sharing permissions providing a snappy SPA user experience.</p>
+          <div class="project-tags">
+            <span>Laravel</span><span>Inertia.js</span><span>Vue.js</span>
+          </div>
+        </div>
+
+        <div class="project-card wip featured" data-status="wip">
+          <div class="project-header">
+            <div class="project-status wip">
+              <span class="pulse wip-pulse"></span> In Progress
+            </div>
+          </div>
+          <div class="featured-badge">Featured</div>
+          <h3 class="project-title">Social Book Network</h3>
+          <p class="project-desc">A collaborative platform for book enthusiasts using Spring Boot for the backend and Angular for the frontend. Integrates Docker for containerisation and Keycloak for advanced identity and access management, focusing on microservices principles and secure social networking features.</p>
+          <div class="project-tags">
+            <span>Spring Boot</span><span>Angular</span><span>Docker</span><span>Keycloak</span><span>Java</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FREELANCE -->
+  <section id="freelance">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span>04 / Freelance & Contractor Work</span>
+      </div>
+      <h2 class="section-title">Client Work</h2>
+      <p class="section-sub">Production websites I maintained and developed features for as a freelancer / contractor / intern.</p>
+      <div class="freelance-grid">
+
+        <div class="freelance-card">
+          <div class="freelance-num">01</div>
+          <div class="freelance-body">
+            <div class="freelance-header">
+              <h3>Nano Innovations</h3>
+              <a href="https://nanoinnovations.co.za/" target="_blank" rel="noopener" class="freelance-link">
+                Visit Site
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+            <p class="freelance-role">Official Corporate Website — Maintenance & Feature Development</p>
+            <p class="freelance-desc">The primary corporate platform for Nano Innovations, a technology firm specialising in digital solutions and financial systems. Responsible for maintaining and implementing challenging application features with complete web app and back-end design — ensuring platform stability, optimising front-end performance, and managing back-end updates to reflect evolving technological capabilities.</p>
+            <div class="freelance-focus">
+              <span class="focus-tag">Infrastructure</span>
+              <span class="focus-tag">Performance</span>
+              <span class="focus-tag">Backend Updates</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="freelance-card">
+          <div class="freelance-num">02</div>
+          <div class="freelance-body">
+            <div class="freelance-header">
+              <h3>NUUD Bank</h3>
+              <a href="https://nuudbank.com/" target="_blank" rel="noopener" class="freelance-link">
+                Visit Site
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+            <p class="freelance-role">Digital Banking Platform — Web Application Maintenance</p>
+            <p class="freelance-desc">A digital banking platform designed for multi-currency management — buying, selling, and spending traditional fiat currencies (Euros, Dollars), precious metals (Gold), and cryptocurrencies in a single interface. Responsible for maintaining multi-currency transaction flows and API integrations, optimising performance, resolving bugs within the digital wallet infrastructure, and ensuring platform security for financial assets.</p>
+            <div class="freelance-focus">
+              <span class="focus-tag">FinTech</span>
+              <span class="focus-tag">API Integration</span>
+              <span class="focus-tag">Security</span>
+              <span class="focus-tag">Multi-currency</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="freelance-card">
+          <div class="freelance-num">03</div>
+          <div class="freelance-body">
+            <div class="freelance-header">
+              <h3>JustCoin</h3>
+              <a href="https://justcoin.nanoinnovations.co.za/" target="_blank" rel="noopener" class="freelance-link">
+                Visit Site
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              </a>
+            </div>
+            <p class="freelance-role">Crypto Trading Platform — Trading Engine Maintenance</p>
+            <p class="freelance-desc">A cryptocurrency wallet and asset trading platform targeted at the African market — providing a secure environment for storing digital assets and participating in crypto-to-fiat or crypto-to-crypto trading. Managed the trading engine and wallet interface, troubleshot real-time data sync issues, updated security protocols, and ensured high availability to accommodate market volatility.</p>
+            <div class="freelance-focus">
+              <span class="focus-tag">Crypto</span>
+              <span class="focus-tag">Real-time Data</span>
+              <span class="focus-tag">High Availability</span>
+              <span class="focus-tag">African Market</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span>05 / Contact</span>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-text">
+          <h2 class="section-title">Let's build something<br><em>great together.</em></h2>
+          <p>I'm currently open to full-time roles, freelance projects, and collaborations. Whether you have a project in mind or just want to connect — my inbox is always open.</p>
+          <div class="contact-links">
+            <a href="mailto:kaymkgb@gmail.com" class="contact-item">
+              <div class="contact-icon">✉️</div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">kaymkgb@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:0670053905" class="contact-item">
+              <div class="contact-icon">📞</div>
+              <div>
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">067 005 3905</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/kamogelo-makgoba-151473318/" target="_blank" rel="noopener" class="contact-item">
+              <div class="contact-icon">💼</div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">Kamogelo Makgoba</span>
+              </div>
+            </a>
+            <a href="https://github.com/Kamo-Gelo-Dev" target="_blank" rel="noopener" class="contact-item">
+              <div class="contact-icon">🐙</div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">Kamo-Gelo-Dev</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label>Your Name</label>
+              <input type="text" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="john@company.com" required />
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary full-width">
+              <span class="btn-text">Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-note" id="form-note"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-logo">KM<span class="accent">.</span></div>
+        <p>Kamogelo Makgoba — Full Stack Developer</p>
+        <div class="footer-links">
+          <a href="https://github.com/Kamo-Gelo-Dev" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/kamogelo-makgoba-151473318/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:kaymkgb@gmail.com">Email</a>
+        </div>
+        <p class="footer-copy">© 2026 Kamogelo Makgoba. Built with ❤️ and clean code.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
